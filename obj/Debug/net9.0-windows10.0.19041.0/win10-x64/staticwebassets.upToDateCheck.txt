@@ -1,0 +1,10 @@
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\images\college photo.png
+wwwroot\images\student_photo.jpg
+wwwroot\index.html
+C:\Users\asus\Desktop\3rd year\Application Development Workshop\Workshop7\Workshop7_Assignment\wwwroot\css\app.css
+C:\Users\asus\Desktop\3rd year\Application Development Workshop\Workshop7\Workshop7_Assignment\wwwroot\css\bootstrap\bootstrap.min.css
+C:\Users\asus\Desktop\3rd year\Application Development Workshop\Workshop7\Workshop7_Assignment\wwwroot\css\bootstrap\bootstrap.min.css.map
+C:\Users\asus\Desktop\3rd year\Application Development Workshop\Workshop7\Workshop7_Assignment\wwwroot\index.html

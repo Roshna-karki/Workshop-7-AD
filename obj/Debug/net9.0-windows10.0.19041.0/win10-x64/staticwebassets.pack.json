@@ -1,0 +1,53 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\asus\\Desktop\\3rd year\\Application Development Workshop\\Workshop7\\Workshop7_Assignment\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\scopedcss\\bundle\\Workshop7_Assignment.styles.css",
+      "PackagePath": "staticwebassets\\Workshop7_Assignment.styles.css"
+    },
+    {
+      "Id": "C:\\Users\\asus\\Desktop\\3rd year\\Application Development Workshop\\Workshop7\\Workshop7_Assignment\\wwwroot\\css\\app.css",
+      "PackagePath": "staticwebassets\\css\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\asus\\Desktop\\3rd year\\Application Development Workshop\\Workshop7\\Workshop7_Assignment\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\asus\\Desktop\\3rd year\\Application Development Workshop\\Workshop7\\Workshop7_Assignment\\wwwroot\\css\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\asus\\Desktop\\3rd year\\Application Development Workshop\\Workshop7\\Workshop7_Assignment\\wwwroot\\images\\college photo.png",
+      "PackagePath": "staticwebassets\\images\\college photo.png"
+    },
+    {
+      "Id": "C:\\Users\\asus\\Desktop\\3rd year\\Application Development Workshop\\Workshop7\\Workshop7_Assignment\\wwwroot\\images\\student_photo.jpg",
+      "PackagePath": "staticwebassets\\images\\student_photo.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asus\\Desktop\\3rd year\\Application Development Workshop\\Workshop7\\Workshop7_Assignment\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\staticwebassets\\msbuild.Workshop7_Assignment.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\staticwebassets\\msbuild.Workshop7_Assignment.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\staticwebassets\\msbuild.build.Workshop7_Assignment.props",
+      "PackagePath": "build\\Workshop7_Assignment.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\staticwebassets\\msbuild.buildMultiTargeting.Workshop7_Assignment.props",
+      "PackagePath": "buildMultiTargeting\\Workshop7_Assignment.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\staticwebassets\\msbuild.buildTransitive.Workshop7_Assignment.props",
+      "PackagePath": "buildTransitive\\Workshop7_Assignment.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
